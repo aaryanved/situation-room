@@ -1,0 +1,14 @@
+# Keep licensed match data and local databases out of agent context.
+stl-hackathon-2026-grid-starter/
+data/cache/
+data/grid/
+*.duckdb
+*.duckdb.wal
+*.zst
+*.parquet
+*.sqlite
+
+# The synthetic feeds are generated. Read backend/src/situation_room/synthetic
+# and sample/synthetic/PROVENANCE.json instead of the JSONL bodies.
+sample/synthetic/events/
+sample/synthetic/ability/

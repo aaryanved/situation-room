@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+**/*.egg-info/
+.ruff_cache/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local databases and licensed GRID data. The synthetic sample under
+# sample/synthetic is original fiction and is meant to be committed.
+data/cache/
+data/grid/
+stl-hackathon-2026-grid-starter/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.sqlite
+*.zst
+
+# IDE noise. Shared project files under .idea, .run, and .junie stay tracked.
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/copilot.data.migration.agent.xml
+frontend/.idea/workspace.xml
+frontend/.idea/usage.statistics.xml
+*.iml.bak

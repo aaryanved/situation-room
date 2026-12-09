@@ -1,0 +1,8 @@
+{
+  "kind": "synthetic",
+  "label": "Fictional sample. Not GRID and not a real team. Same event shape as the hackathon starter, so the app runs before GRID access.",
+  "generator": "situation_room.synthetic",
+  "tournament": "Harbor Circuit",
+  "series": 10,
+  "note": "Team and player names are invented. Map diagrams are original. Do not read these numbers as a scouting report."
+}

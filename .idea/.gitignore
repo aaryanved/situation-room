@@ -1,0 +1,6 @@
+# Keep shared project files. Drop machine-local state.
+workspace.xml
+usage.statistics.xml
+shelf/
+copilot.data.migration.agent.xml
+.idea/workspace.xml

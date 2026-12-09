@@ -1,0 +1,11 @@
+series_id,event,stage,scheduled_start,teams,file,ability_supplement
+syn-5001,Harbor Circuit,Group,2026-02-06T18:00:00Z,Northwind vs Lantern,events/events_syn-5001_grid.jsonl,ability/syn-5001.jsonl
+syn-5002,Harbor Circuit,Group,2026-02-13T18:00:00Z,Northwind vs Kiln,events/events_syn-5002_grid.jsonl,ability/syn-5002.jsonl
+syn-5003,Harbor Circuit,Group,2026-02-20T18:00:00Z,Northwind vs Paper Club,events/events_syn-5003_grid.jsonl,ability/syn-5003.jsonl
+syn-5004,Harbor Circuit,Group,2026-02-27T18:00:00Z,Northwind vs Red Finch,events/events_syn-5004_grid.jsonl,ability/syn-5004.jsonl
+syn-5005,Harbor Circuit,Group,2026-03-06T18:00:00Z,Northwind vs Glass Harbor,events/events_syn-5005_grid.jsonl,ability/syn-5005.jsonl
+syn-5006,Harbor Circuit,Group,2026-03-13T18:00:00Z,Northwind vs Lantern,events/events_syn-5006_grid.jsonl,ability/syn-5006.jsonl
+syn-5007,Harbor Circuit,Group,2026-03-20T18:00:00Z,Northwind vs Kiln,events/events_syn-5007_grid.jsonl,ability/syn-5007.jsonl
+syn-5008,Harbor Circuit,Group,2026-03-27T18:00:00Z,Northwind vs Paper Club,events/events_syn-5008_grid.jsonl,ability/syn-5008.jsonl
+syn-5009,Harbor Circuit,Group,2026-04-03T18:00:00Z,Northwind vs Red Finch,events/events_syn-5009_grid.jsonl,ability/syn-5009.jsonl
+syn-5010,Harbor Circuit,Group,2026-04-10T18:00:00Z,Northwind vs Glass Harbor,events/events_syn-5010_grid.jsonl,ability/syn-5010.jsonl

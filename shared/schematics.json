@@ -1,0 +1,34 @@
+{
+  "note": "Original coaching diagrams in normalised coordinates (y up). They are aligned only when a game's map.bounds match the bounds below. They are not Riot minimaps and are not applied to real GRID coordinates.",
+  "maps": {
+    "Ascent": {
+      "bounds": {"min_x": 0, "min_y": 0, "max_x": 10000, "max_y": 10000},
+      "regions": {
+        "A": [0.64, 0.62, 0.3, 0.32],
+        "B": [0.06, 0.06, 0.3, 0.32],
+        "Mid": [0.38, 0.38, 0.24, 0.24]
+      },
+      "lines": [
+        [0.36, 0.22, 0.36, 0.62],
+        [0.36, 0.62, 0.64, 0.62],
+        [0.64, 0.62, 0.64, 0.94],
+        [0.06, 0.38, 0.38, 0.38],
+        [0.5, 0.38, 0.5, 0.62]
+      ]
+    },
+    "Bind": {
+      "bounds": {"min_x": 0, "min_y": 0, "max_x": 12000, "max_y": 8000},
+      "regions": {
+        "A": [0.06, 0.58, 0.28, 0.34],
+        "B": [0.66, 0.58, 0.28, 0.34],
+        "Mid": [0.36, 0.12, 0.28, 0.3]
+      },
+      "lines": [
+        [0.34, 0.42, 0.66, 0.42],
+        [0.34, 0.42, 0.34, 0.75],
+        [0.66, 0.42, 0.66, 0.75],
+        [0.5, 0.12, 0.5, 0.42]
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "default": "ascent-anti-eco-b-retake",
+  "presets": [
+    {
+      "id": "ascent-anti-eco-b-retake",
+      "label": "Anti-eco B retake",
+      "detail": "Northwind, Ascent, defense. 23 rounds.",
+      "query": {
+        "team_id": "syn-team-northwind",
+        "map": "Ascent",
+        "side": "defense",
+        "economy": "anti-eco",
+        "numbers": "any",
+        "pressure": "any",
+        "pattern": "b-retake"
+      }
+    },
+    {
+      "id": "thin-pistol",
+      "label": "Thin pistol sample",
+      "detail": "Northwind, Ascent, attack. 3 rounds.",
+      "query": {
+        "team_id": "syn-team-northwind",
+        "map": "Ascent",
+        "side": "attack",
+        "economy": "pistol",
+        "numbers": "man-down",
+        "pressure": "must-win",
+        "pattern": "a-hit"
+      }
+    }
+  ]
+}
