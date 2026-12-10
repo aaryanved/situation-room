@@ -237,6 +237,59 @@ def test_explicit_site_beats_geometry_and_kill_weapon_comes_from_state_delta():
     assert kill_moment.victim_x == pytest.approx(2000)
 
 
+def test_plant_alive_snapshot_ignores_kills_after_the_plant(monkeypatch):
+    import situation_room.grid.fold as fold
+
+    teams = _teams()
+    dead_teams = _teams()
+    dead_teams[1]["players"][0]["alive"] = False
+    dead_state = {"id": "s", "valid": True, "games": [_game("g", dead_teams)]}
+    start, end = _edges(True)
+    plant = _envelope(
+        60,
+        [{
+            "id": "p1",
+            "type": "player-completed-plantBomb",
+            "actor": {"type": "player", "id": "a1", "state": {"game": {"position": {"x": 2100, "y": 2200}}}},
+            "target": {"type": "plantBomb", "id": "spike", "state": {"site": "B"}},
+            "seriesState": {"id": "s", "valid": True, "games": [_game("g", teams)]},
+        }],
+        "2026-01-01T00:00:40.000Z",
+    )
+    kill = _envelope(
+        70,
+        [{
+            "id": "k1",
+            "type": "player-killed-player",
+            "actor": {"type": "player", "id": "a1", "state": {"game": {"position": {"x": 7000, "y": 7500}}}},
+            "target": {"type": "player", "id": "d1", "state": {"alive": False, "game": {"position": {"x": 2000, "y": 2000}}}},
+            "seriesState": dead_state,
+        }],
+        "2026-01-01T00:00:50.000Z",
+    )
+    won = _won("atk")
+    won["events"][0]["seriesState"] = dead_state
+    snapshots = []
+    finish = fold._finish
+
+    def capture_snapshot(rnd, *args):
+        snapshots.append(dict(rnd.plant.alive))
+        return finish(rnd, *args)
+
+    monkeypatch.setattr(fold, "_finish", capture_snapshot)
+    records = fold_series(
+        [start, _round_start("g", 4, teams), plant, kill, won, end],
+        {},
+        series_id="s",
+        scheduled_start="2026-01-01T00:00:00Z",
+        event_name="test",
+    )
+    assert len(records) == 1
+    assert snapshots[0]["d1"] is True
+    assert next(feature for feature in records[0].features if feature.side == "attack").man_diff == 0
+    assert next(moment for moment in records[0].moments if moment.kind == "kill").victim_player_id == "d1"
+
+
 def test_gap_exceeded_uses_the_nearer_frame_and_missing_both_has_no_position():
     near, aim = parse_supplement(
         {
